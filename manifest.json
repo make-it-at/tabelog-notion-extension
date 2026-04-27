@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "食べログ → Notion 一括転記",
+  "version": "1.0.0",
+  "description": "食べログ検索結果ページから店舗情報をNotionデータベースへ一括転記するChrome拡張",
+  "permissions": ["activeTab", "scripting", "storage"],
+  "host_permissions": [
+    "https://tabelog.com/*",
+    "https://api.notion.com/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "食べログ → Notion 一括転記"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
